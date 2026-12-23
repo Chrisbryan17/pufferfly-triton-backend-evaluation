@@ -1,0 +1,4 @@
+numpy>=1.26
+pytest>=8
+torch>=2.5
+# For the optional GPU path install a CUDA-compatible PyTorch + Triton separately.

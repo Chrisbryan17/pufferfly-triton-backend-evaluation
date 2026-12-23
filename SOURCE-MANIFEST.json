@@ -1,0 +1,104 @@
+[
+    {
+        "path":  "src/pufferfly/__init__.py",
+        "git_blob_sha1":  "a7363f2d6bc90810b5cb88cfb4d0736d4b25b0bc",
+        "sha256":  "65f6b011c5bccbf5e4cf750ee34084a5daff962e2e82f3f8551e6de7565460a5",
+        "bytes":  360
+    },
+    {
+        "path":  "src/pufferfly/arena.py",
+        "git_blob_sha1":  "210d5bc7eceb1ced65b94a3a1b569034badd3d38",
+        "sha256":  "f1e0a2f95ffe15243bd5ae3a204906f054f819768101a4d776178d1b482b3899",
+        "bytes":  4530
+    },
+    {
+        "path":  "src/pufferfly/artifact.py",
+        "git_blob_sha1":  "2b2688bdf09b197feabda222e8f98989dd488289",
+        "sha256":  "e13c3075ac5cb19a284bc470ba305e1544e7aaa72777c7a105cb832e1b948bf6",
+        "bytes":  7084
+    },
+    {
+        "path":  "src/pufferfly/config.py",
+        "git_blob_sha1":  "92debbd991f15596380c0b28613932465ec12a2d",
+        "sha256":  "1b239c42f6812e1be5841c2295a965ad79c46ef2deb4ad0a3a75f2ee2dae8109",
+        "bytes":  4154
+    },
+    {
+        "path":  "src/pufferfly/motor.py",
+        "git_blob_sha1":  "6ab05e62577c6b239cbcaa3c4b32379a3e1e5380",
+        "sha256":  "257551a62905199ea34232205b6630c66be436d7fd5fda68fd1e24c9456adcbc",
+        "bytes":  3924
+    },
+    {
+        "path":  "src/pufferfly/roles.py",
+        "git_blob_sha1":  "79b3a6ad420a7936c575b03f49416c0739b0eacd",
+        "sha256":  "8c7cd6b74b82649404bb962703d52b68090bf102a8d8279eb43a0a3ae55a958d",
+        "bytes":  4835
+    },
+    {
+        "path":  "src/pufferfly/scenarios.py",
+        "git_blob_sha1":  "d8924f053fbc9a8cade750508b12c98f148ededd",
+        "sha256":  "2c3ddc15c816e0875357d4f0196bf7f0fbacb2c033d075a874291c04d25ec654",
+        "bytes":  6299
+    },
+    {
+        "path":  "src/pufferfly/sensory.py",
+        "git_blob_sha1":  "e6916d4963797572fccc1924f1728ded2c2358a6",
+        "sha256":  "f68b290d1f9046d2bd4dde7fc5534d58162f8cfa15ee4342e8acc540144ce5b6",
+        "bytes":  2977
+    },
+    {
+        "path":  "src/pufferfly/backends/__init__.py",
+        "git_blob_sha1":  "d57b4cf465dd4b664f929500a1471c7a2823e2f1",
+        "sha256":  "3344ef81f5a4013262781f26a95310cafa41d53aa5fbfc308ec716182fb96f72",
+        "bytes":  287
+    },
+    {
+        "path":  "src/pufferfly/backends/base.py",
+        "git_blob_sha1":  "c680736807c6d32d0e241ccada97fe40f799c4fc",
+        "sha256":  "cd6bb776ff3ff3f5675ac4ffe47d2e18d84a95d0cd8e2757d65099adfdff9518",
+        "bytes":  809
+    },
+    {
+        "path":  "src/pufferfly/backends/reference.py",
+        "git_blob_sha1":  "bcfc533e5d5116db18e2898cabb2529ed9e8706a",
+        "sha256":  "cd058edb83fc7cb5ffc496350def08f5b0d11ed707c85f2a2c631a7d34d95e4e",
+        "bytes":  7128
+    },
+    {
+        "path":  "src/pufferfly/backends/torch_triton.py",
+        "git_blob_sha1":  "68657e534f493efca21ec0be862823a6cd61b72b",
+        "sha256":  "8f016ac241e6a69a45e1f2bc343362b7c30e808eaa904959d777813002a21acc",
+        "bytes":  18479
+    },
+    {
+        "path":  "src/pufferfly/kernels/__init__.py",
+        "git_blob_sha1":  "2e532236d5491ba6ebeb93f7682dec628ebcd4c5",
+        "sha256":  "09af2ea4b9aa21c70836864e962e8d270c8b87c8c550220861f21d6f69225333",
+        "bytes":  54
+    },
+    {
+        "path":  "src/pufferfly/kernels/lif_triton.py",
+        "git_blob_sha1":  "f7ad37ec2251c3b6843a51512d4193a327ae3310",
+        "sha256":  "f5edc2c8b9735322cc0e681b642303d6435ef0798212aac89b94e3d146d7b5f6",
+        "bytes":  6514
+    },
+    {
+        "path":  "tests/test_reference_backend.py",
+        "git_blob_sha1":  "e219f2a75780e54d35ab3fb2b83b3ce34adabf4d",
+        "sha256":  "f688a904bdfc8993806fb8977d2fd89394dd9f2e09a33e98f7e7fe31e02a7c4f",
+        "bytes":  2018
+    },
+    {
+        "path":  "tests/test_torch_backend_contract.py",
+        "git_blob_sha1":  "a4452aa910a8354d5c27c5675b66ed882e4682f3",
+        "sha256":  "f8cbc6a5592113c1c04a04055e6a265ea1e74b8fabd6c40484d9b9faed4464ad",
+        "bytes":  3252
+    },
+    {
+        "path":  "tests/test_torch_gpu.py",
+        "git_blob_sha1":  "fdb2a0cf4b8cdb19b765dfcbeeff1060587acea8",
+        "sha256":  "d8494eaa4889ced8ddc583360f854b726439b3ef3793f65ce207d884d111f844",
+        "bytes":  1275
+    }
+]
